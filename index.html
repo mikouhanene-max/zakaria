@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>أهمية الطب البديل والتداوي بالأعشاب</title>
+  <meta name="description" content="مقاربة مبسطة لأهمية الطب البديل والتداوي بالأعشاب، فوائده، أمثلة لأعشاب شائعة، ونصائح للسلامة." />
+  <style>
+    :root{
+      --bg:#f6f9fc;
+      --card:#ffffff;
+      --accent:#2b8a9f;
+      --muted:#657786;
+      --danger:#c0392b;
+      --glass: rgba(255,255,255,0.7);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg), #e9f2f6 60%);
+      color:#0b2540;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+      padding:24px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:16px;
+    }
+    .container{
+      width:100%;
+      max-width:980px;
+      margin:0 auto;
+      padding:20px;
+    }
+    header.hero{
+      background: linear-gradient(90deg, rgba(43,138,159,0.12), rgba(43,138,159,0.05));
+      border-radius:14px;
+      padding:18px;
+      display:flex;
+      gap:16px;
+      align-items:center;
+      box-shadow: 0 6px 20px rgba(11,37,64,0.06);
+    }
+    .logo{
+      width:86px;
+      height:86px;
+      flex:0 0 86px;
+      display:grid;
+      place-items:center;
+      border-radius:12px;
+      background:var(--card);
+      box-shadow: 0 4px 12px rgba(11,37,64,0.06);
+    }
+    .logo svg{width:52px;height:52px}
+    .hero h1{
+      margin:0 0 6px 0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+    .hero p{margin:0;color:var(--muted)}
+    main{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+      align-items:start;
+    }
+    @media (max-width:880px){
+      main{grid-template-columns:1fr}
+    }
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:16px;
+      box-shadow:0 8px 18px rgba(11,37,64,0.06);
+    }
+    .section-title{
+      display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;
+    }
+    .section-title h2{margin:0;font-size:18px}
+    ul.benefits{
+      list-style: none;
+      padding:0;
+      margin:0;
+    }
+    ul.benefits li{
+      padding:10px 0;
+      border-bottom:1px dashed #eef6f9;
+      color:#123;
+    }
+    .small{font-size:14px;color:var(--muted)}
+    .herb-list{display:grid;gap:10px}
+    .herb{
+      padding:10px;border-radius:8px;border:1px solid #eef6f9;display:flex;gap:10px;align-items:center;
+    }
+    .herb svg{width:44px;height:44px;flex:0 0 44px}
+    .cta{
+      display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;
+    }
+    button{
+      border:0;padding:10px 12px;border-radius:10px;background:var(--accent);color:white;font-weight:600;cursor:pointer;
+      box-shadow: 0 6px 14px rgba(43,138,159,0.12);
+    }
+    button.ghost{background:transparent;color:var(--accent);border:1px solid rgba(43,138,159,0.12)}
+    .warning{background:linear-gradient(90deg,#fff3f2,#fff8f7);border-left:4px solid var(--danger);padding:10px;border-radius:8px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    /* Accordion */
+    .accordion{margin-top:8px}
+    .acc-item{border:1px solid #eef6f9;border-radius:8px;overflow:hidden}
+    .acc-head{padding:10px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;background:var(--glass)}
+    .acc-body{padding:12px;display:none;background:linear-gradient(180deg,#fff,#fbfeff)}
+    .show{display:block}
+    /* print */
+    @media print{
+      body{padding:0;background:#fff}
+      .hero{box-shadow:none}
+      .card{box-shadow:none}
+      button{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="hero" aria-labelledby="page-title">
+      <div class="logo" aria-hidden="true">
+        <!-- simple plant icon -->
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 21s6-5 6-10a6 6 0 10-12 0c0 5 6 10 6 10z" fill="#2b8a9f" opacity="0.95"/>
+          <path d="M12 3c1.8 2.6 4.6 4.2 7 4M12 3C10.2 5.6 7.4 7.2 5 7" stroke="#fff" stroke-width="0.8" opacity="0.7"/>
+        </svg>
+      </div>
+      <div class="hero-text">
+        <h1 id="page-title">الطب البديل والتداوي بالأعشاب — لماذا هو مهم؟</h1>
+        <p class="small">نظرة عامة مبسطة عن الفوائد، الاستخدام الآمن، وتحذيرات مهمة. للمعلومات العامة فقط.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="importance">
+        <div class="section-title">
+          <h2 id="importance">أهمية الطب البديل</h2>
+        </div>
+        <p class="small">
+          الطب البديل — بما في ذلك التداوي بالأعشاب والعلاجات التقليدية — يمثل تراثاً طبياً طويلاً لدى شعوب عديدة. يعتمد عليه البعض لتكملة الرعاية الصحية التقليدية، وقد يوفر حلولاً مساندة للأعراض المزمنة، تحسين نمط الحياة، ودعم الصحة النفسية والبدنية.
+        </p>
+
+        <h3 style="margin-top:14px">فوائد شائعة</h3>
+        <ul class="benefits" aria-live="polite">
+          <li><strong>دعم التوازن الجسدي:</strong> بعض الأعشاب تساعد في تحسين الهضم، النوم، والمناعة.</li>
+          <li><strong>تخفيف الأعراض:</strong> تخفيف ألم خفيف، توتر، أو التهابات سطحية عند استخدامها بالطريقة الصحيحة.</li>
+          <li><strong>نهج شامل:</strong> يركز كثير من الممارسات الشاملة على النظام الغذائي، الحركة، والنشاط النفسي.</li>
+          <li><strong>ثقافي وتاريخي:</strong> الحفاظ على معارف شعبية لها قيمة ثقافية وعلمية قد تستفيد منها الأبحاث الحديثة.</li>
+        </ul>
+
+        <div style="margin-top:12px" class="cta" role="region" aria-label="إجراءات">
+          <button id="showHerbs">أمثلة لأعشاب شائعة</button>
+          <button class="ghost" id="printBtn">طباعة الصفحة</button>
+        </div>
+
+        <div style="margin-top:14px" class="warning" role="note">
+          <strong>تنبيه مهم:</strong> المعلومات هنا عامة فقط. لا تستبدل الأعشاب علاجات طبية ضرورية — استشر طبيبك أو صيدليّك خاصةً إذا كنت تتناول أدوية وصفية أو مصاب بحالة مزمنة.
+        </div>
+      </section>
+
+      <aside class="card" aria-labelledby="sidebar">
+        <div class="section-title">
+          <h2 id="sidebar">ملخص سريع</h2>
+        </div>
+        <p class="small"><strong>نقاط سريعة:</strong></p>
+        <ul class="benefits">
+          <li><strong>آمن نسبياً</strong> عند الاستخدام الصحيح والجرعات المعقولة.</li>
+          <li><strong>قد يتفاعل</strong> مع أدوية وصفية—تصرف بحذر.</li>
+          <li><strong>ابحث عن مصدر موثوق</strong> واشترِ منتجات عالية الجودة.</li>
+        </ul>
+
+        <div class="accordion" id="herbAccordion" aria-hidden="true" tabindex="0">
+          <!-- will be filled by JS when user requests examples -->
+        </div>
+
+        <div style="margin-top:12px" class="small">
+          <strong>متى تراجع الطبيب؟</strong>
+          <p class="small">عند تفاقم الأعراض، وجود حمى مستمرة، ألم شديد، أعراض مؤثرة على الوظائف اليومية، أو قبل تجربة علاج عشبي أثناء الحمل أو الرضاعة.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="small card" role="contentinfo">
+      <p>حقوق المحتوى محفوظة • هذه صفحة معلوماتية عامة فقط وليست بديلاً عن التشخيص أو العلاج الطبي.</p>
+    </footer>
+  </div>
+
+  <script>
+    // بيانات أمثلة الأعشاب (يمكن تعديلها)
+    const herbs = [
+      {
+        name: "النعناع",
+        uses: "مفيد للهضم، تخفيف الغازات، وتهدئة اضطراب المعدة الخفيف.",
+        caution: "قد يهيج مريءً لدى بعض الأشخاص؛ تجنّبه عند وجود ارتجاع مريئي شديد."
+      },
+      {
+        name: "الزنجبيل",
+        uses: "يقلل الغثيان، يحسن الهضم، وله خصائص مضادة للالتهاب الخفيفة.",
+        caution: "بجرعات عالية قد يسبب حرقة؛ قد يتداخل مع أدوية سيولة الدم."
+      },
+      {
+        name: "البابونج",
+        uses: "مهدئ يساعد على النوم وتخفيف التوتر، ويستخدم موضعياً لالتهابات الجلد الخفيفة.",
+        caution: "قد يسبب حساسية لدى من لديهم حساسية من نباتات الفصيلة النجمية."
+      },
+      {
+        name: "الكركم",
+        uses: "مضاد التهابات طبيعي، يُستخدم كمكمل لتقليل علامات الالتهاب المزمن.",
+        caution: "جرعات عالية قد تؤثر في وظائف المرارة أو تتداخل مع أدوية سيولة الدم."
+      }
+    ];
+
+    // إنشاء عناصر الأكورديون
+    function buildAccordion(){
+      const container = document.getElementById('herbAccordion');
+      container.innerHTML = "";
+      herbs.forEach((h, idx) => {
+        const item = document.createElement('div');
+        item.className = 'acc-item';
+        item.innerHTML = `
+          <div class="acc-head" role="button" aria-expanded="false" data-idx="${idx}">
+            <strong>${h.name}</strong>
+            <span class="small">انقر للعرض ▾</span>
+          </div>
+          <div class="acc-body" id="body-${idx}">
+            <p><strong>الاستخدام:</strong> ${h.uses}</p>
+            <p><strong>تحذير:</strong> ${h.caution}</p>
+          </div>
+        `;
+        container.appendChild(item);
+      });
+
+      // ربط أحداث الطي/الفتح
+      container.querySelectorAll('.acc-head').forEach(head=>{
+        head.addEventListener('click', () => {
+          const idx = head.getAttribute('data-idx');
+          const body = document.getElementById('body-' + idx);
+          const expanded = head.getAttribute('aria-expanded') === 'true';
+          head.setAttribute('aria-expanded', String(!expanded));
+          if (!expanded) {
+            body.classList.add('show');
+            head.querySelector('span').textContent = 'إخفاء ▴';
+          } else {
+            body.classList.remove('show');
+            head.querySelector('span').textContent = 'انقر للعرض ▾';
+          }
+        });
+      });
+      container.setAttribute('aria-hidden','false');
+    }
+
+    document.getElementById('showHerbs').addEventListener('click', () => {
+      buildAccordion();
+      // تمرير إلى الأكورديون في الشريط الجانبي
+      const a = document.getElementById('herbAccordion');
+      if (a) a.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    // تحسين الوصول: تفعيل الإظهار الافتراضي في عرض الطباعة الصغيرة (اختياري)
+    // النهاية
+  </script>
+</body>
+</html>
